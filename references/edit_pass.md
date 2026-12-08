@@ -91,6 +91,19 @@ was picked as the human text over both the unedited draft and the real human par
 19. **Search for the pattern.** When one phrase is a tell, search the whole text for the
     same wording ("ran no", "held", "hold") and fix every instance. Report how many you
     found and fixed.
+20. **Cut the superficial tail.** For each trailing participle or "creating/driving/
+    contributing" clause, delete it and reread. If the sentence still carries its fact,
+    leave it deleted. Keep a tail only when it states a fact or mechanism.
+21. **Report the source, not its existence.** Replace "documented in", "featured in", "his
+    CV lists", "cited in... confirming its relevance" with what the source says and its
+    figure, or drop the sentence.
+22. **Cut announcements, corrective framings and boilerplate.** Delete "In this section we
+    will...", "rather than", "does not establish", "it's important to note", "I hope this
+    helps", "Would you like...", and the "Despite... faces challenges" formula. Rewrite a
+    gap as what you did or didn't check, in first person.
+23. **Choose the dash replacement by sense, then check the hygiene list.** Do not turn every
+    dash into a period. Then look for stray Markdown or bold, placeholders, tracking
+    parameters, and citations without a page or that open a different paper.
 
 ## Before and after (invented)
 

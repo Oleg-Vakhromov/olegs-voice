@@ -59,7 +59,10 @@ and the reader sees the contrast or the cause.
   participle ("rising on Monday before falling on Tuesday").
 - **Where cause must be stated, keep it small and inside the sentence:** a trailing
   participle ("forcing it to...", "leaving..."), "thanks in part to", "in turn". The cause
-  rides on the fact; it never gets a sentence of its own.
+  rides on the fact; it never gets a sentence of its own. The participle must state a fact
+  or a mechanism ("forcing it to close two depots"). One that only evaluates the fact
+  ("highlighting", "underscoring", "reflecting", "contributing to") is a superficial
+  analysis; delete it (SKILL.md section 4).
 - **Test:** delete the connective. If the sentence still makes sense, leave it deleted. If
   the argument now has a gap, put the connective back.
 

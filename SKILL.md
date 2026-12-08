@@ -1,6 +1,6 @@
 ---
 name: olegs-voice
-version: 3.4.0
+version: 3.6.0
 description: |
   Write or rewrite any prose so it reads like a careful person wrote it, not an AI
   assistant: messages, emails, memos, comments, reports, papers, articles. One voice for
@@ -50,15 +50,20 @@ thin, say so in one sentence or shrink the claim to what the evidence carries.
 **What follows the strongest evidence.** The remaining facts that are concrete and true
 stay in, in short paragraphs beside the facts they touch: a precedent, a rival's number, an
 outsider's remark, a detail about one actor. Cut only what repeats, what only reports the
-process, and what only says the content matters. Do not cut a fact because the argument
-does not need it; human prose carries such facts, and a text without them reads as
-machine-selected. Chronology and method detail wait unless the reader needs them.
+process, what only says the content matters, and what is unrelated to the core idea (rule
+9). Do not cut a related fact because the argument does not need it; human prose carries
+such facts, and a text without them reads as machine-selected. A related fact that cuts
+against the claim stays as the counter-argument (rule 10). Chronology and method detail
+wait unless the reader needs them.
 
 **Rules**
 1. **The opening carries the point.** The first sentence gives the news, the claim or the
-   ask. It may carry one interpretive clause that says what the event signals ("...,
-   signaling confidence in...", "..., showing investors it can hold costs"). That clause is
-   the one place the text says why it matters (see rule 6).
+   ask. It may carry one interpretive clause that says what the event signals ("..., which
+   the company said signals confidence in demand", "..., a sign of confidence, the chief
+   executive said"). The clause must be attributed to a source or tied to a figure in the
+   same sentence. An unattributed "signaling...", "showing..." or "reflecting..." is a
+   superficial analysis (section 4) and goes. That clause is the one place the text says why
+   it matters (see rule 6).
 2. **Claim first, number behind it.** A number is evidence for a claim. State the claim,
    then the figure. Totals, breakdowns and comparisons come after the reader knows what
    they measure, usually after the explanation, not before it.
@@ -83,6 +88,26 @@ machine-selected. Chronology and method detail wait unless the reader needs them
 8. **Test it aloud.** If you would not say it in that order to the reader's face, reorder
    it. The first sentence of each paragraph, read alone, should carry a fact or a claim and
    outline the story.
+9. **Pick one core idea; each paragraph does one job for it.** Before drafting from a pile
+   of facts, write the core idea in one sentence. Give each paragraph one job: the claim, the
+   cause, the cost, the action. A paragraph with a second job is split or cut. A recap of
+   everything supplied is not a post; the core idea is the filter.
+10. **Select facts by relevance, not by support.** Test each fact against the core idea:
+    related or unrelated. A related fact that supports the idea is evidence. A related fact
+    that cuts against it is the counter-argument; it goes in beside the claim it limits, with
+    its weight (a 31% to 57% jump in one income bracket against a rise of about 5% in the
+    brackets on either side). An unrelated fact is cut, even when the author supplied it.
+    Never use "supports" as the test, because it drops the counter-argument.
+11. **Advice to a reader: write to "you".** When the text tells a reader what to do (a client
+    note, a LinkedIn post), open on the decision addressed to the reader ("If you haven't
+    itemized, consider it this year"), give the cause in a short clause ("thanks to the
+    quadrupled SALT deduction"), state the cost in one line, and end on numbered imperative
+    steps in the order the reader acts, gated by "if" where a step depends on the reader's
+    case. Use one standout figure with its from-to, and name the specific numbers and
+    timing moves the reader needs (which figures to have ready, what to do before a
+    deadline). Those come from the author's practice: ask the author for them, and never
+    fill the list with generic steps or repeat the same ask in different words. State a
+    personal position ("I would...") only when the author asks for one.
 
 **Before:** "Of the 97 papers, 16 expand from seeds, 3 are multi-round, 1 reports yield, 1
 reports recall; the filter limited recall on ESG (103/106 misses) but not resilience (21/23),
@@ -206,16 +231,40 @@ garner, highlight (verb), interplay, intricate/intricacies, key (adjective), lan
 (abstract), pivotal, showcase, tapestry (abstract), testament, underscore (verb), valuable,
 vibrant`
 
+### More AI vocabulary: never use, or flag when two or more appear together
+Never use: `bolstered, deep dive, meticulous/meticulously, robust, resonate with, encompassing,
+cultivating, valuable insights, nestled, breathtaking, gateway (figurative), seamlessly,
+thoughtfully (of design or work), imperative, utmost, contribute meaningfully, commitment to,
+dedication to, diverse array, rich (heritage, history), profound, groundbreaking, renowned,
+exemplifies, value-driven`.
+Flag as a density tell (fine alone, a cluster is the tell): `challenge, clearer, dependable,
+echoed, foster, matters, multifaceted, practical, quietly, steady, universally, ensuring,
+reflecting, symbolizing, contributing to`. In research writing, also watch `causal, empirical,
+correlate` when they decorate a sentence that reports no causal or empirical result.
+A word on these lists does not make its synonyms safe or unsafe. Fix the sentence, not the word.
+
 ### Significance inflation: cut
 `stands/serves as, is a testament/reminder, vital/significant/crucial/pivotal role, underscores
-its importance, reflects broader, setting the stage for, key turning point, evolving landscape`
+its importance, reflects broader, setting the stage for, key turning point, evolving landscape,
+has shaped conversations/debate about, symbolizing its enduring, marking/shaping the, represents
+a shift, focal point, indelible mark, deeply rooted, forms part of the wider, continues to thrive
+as an integral part, the future of X lies in its ability to`
+A hedged preamble that admits the subject is minor and then argues its importance anyway
+("Though minor, it matters because...") is the same inflation. Cut both halves.
 
 ### Copula avoidance: revert to "is/are"
-`"serves as X"` becomes `"is X"`; `"boasts/features/offers"` becomes `"has"`.
+`"serves as X"` becomes `"is X"`; `"boasts/features/offers/maintains"` becomes `"has"`.
+Also revert `stands as, marks, functions as, operates as, represents a`, "began his career as"
+(was), "ventured into X as a candidate" (was a candidate), and a lead that says "X refers to"
+or "X is a curated compilation of" instead of saying what X is.
 
 ### Structural AI tells: rewrite
 - **Dashes:** only Zinsser's two uses (to explain the first half of a sentence, or to set
-  off one aside). At most one per paragraph. Otherwise use a period.
+  off one aside). At most one per paragraph. Where a dash is removed, choose the replacement by sense (a
+  comma, parentheses, a new sentence, a rebuilt clause). Do not default to a period every
+  time: uniform commas and periods are now a tell of their own. Never build an aphorism from a
+  dash, a negation and a triad ("not a career, not a body of work, not sustained relevance —
+  just an algorithmic moment").
 - **Rule of three:** forced triads, cut to what is actually distinct.
 - **Negative parallelism** `"It's not just X; it's Y"`: just say Y.
 - **Staged reveal:** a denial followed by the answer ("The models have improved, but the
@@ -256,8 +305,11 @@ its importance, reflects broader, setting the stage for, key turning point, evol
   the reviewer", "fell victim to", "slipped through"). State plainly what happened: "raised
   by the reviewer were not resolved", not "survived the reviewer".
 - **Conclusion before evidence:** don't assert that evidence proves or disproves a claim
-  before giving the evidence ("drops the facts that prove it"). State the gap plainly
-  ("does not substantiate the claim"), then let a "For instance," list carry the proof.
+  before giving the evidence ("drops the facts that prove it"). State the gap as
+  what you did or didn't check ("I didn't find the figure in the 3,355 papers"), then let a
+  "For instance," list carry the proof. Never write "does not establish", "does not by
+  itself establish" or "based on available information": those are corrective framings, a
+  2026 tell.
 - **"Where X sits":** a clear AI-writing tell. Never write "names where the figure sits/
   lives". Use a plain verb instead ("names which cells show the figure").
 - **Examples folded into the claim sentence:** don't compress a list of supporting examples
@@ -278,6 +330,20 @@ its importance, reflects broader, setting the stage for, key turning point, evol
 - **Wrong verb for the object:** a method, design, approach or protocol is applied or used, not run. You run a program, a script, a query or a search. "We ran the method twice" becomes "We applied the method twice". Check each verb against what it governs.
 - **Colon as a joint:** a colon introduces a list, a quotation or a definition that is only a list of terms. It must not join two clauses ("It still recovers papers: in one study...", "The threshold sets the trade-off: too high drops..."). Use a period, "because" or "so". At most one colon in a page of prose, and none where a period works.
 - **One fix is a search:** when a reader flags a phrase, search the whole text for the same pattern, fix every instance and report the count. Fixing only the quoted sentence leaves the tell in the rest of the text.
+- **Superficial `-ing` tail or unmeasured effect:** a participle or clause that comments on what a fact means ("..., highlighting its importance", "creating a lively community", "driving a commitment to...", "contributing to the development of..."). Test: delete the tail. If the sentence still carries the fact, leave it deleted. A trailing participle stays only when it states a fact or mechanism ("forcing it to close two depots").
+- **Existence of a source as proof of importance:** "documented in regional press", "featured in", "cited in... confirming its relevance", "his CV lists", "the filing records that". Say what the source says, with its figure, or drop the sentence. A source's existence is not a finding.
+- **Vague connection:** "associated with", "connected to", "in connection with". State the relationship ("was CEO of", "taught at").
+- **Challenges formula:** "Despite its X, Y faces challenges... Despite these challenges, Y continues to...", and headings such as "Challenges and legacy" or "Future outlook". Name the actual obstacle with its number, or cut the paragraph. A paper's Future work section names specific work.
+- **Corrective framing:** "should be treated as X rather than Y", "should not be confused with", "does not establish", and the reversed "Y rather than X" parallelism ("a bridge between A and B rather than a replacement"). Say what the thing is.
+- **Gap-filling speculation and availability disclaimers:** "specific details are limited", "not widely documented", "likely supports...", "keeps a low profile". Never fill a missing fact with a probable one; say what you didn't find, in first person (rule 7).
+- **Didactic warnings:** "it's important to note/remember", "it is crucial to differentiate X from Y to prevent confusion", "always check before you use". State the consequence or cut.
+- **Announcing the text:** "In this section we will discuss", "In this article we will explore", "The purpose is to provide a comprehensive understanding". Begin with the first fact.
+- **Chatbot and letter boilerplate:** "Certainly!", "Of course!", "I hope this helps", "I hope this message finds you well", "Would you like me to...", "Is there anything else", "Here is a...", "You're absolutely right!" ("You're right." stays), "Thank you for your understanding and assistance", "We remain committed to... and are open to further guidance", "As of my last knowledge update". Also "I'm committed to ensuring", "I urge you to", "I have carefully reviewed", "apologies for any inconvenience", "please point out any specific issues": a clerk's register, not the author's.
+- **Stacked figures:** a negation, a triad and a metaphor in one passage ("not a mirror but a portal", "wear a press badge like armor"). One figure per piece at most (section 2); keep none in argument.
+- **Meta-leak:** no commentary on the writing's own tone, neutrality or compliance inside the text ("in a neutral tone", "to avoid promotional language", "all claims verified"). Do the thing; don't announce it.
+- **Notability and presence talk:** "independent coverage", "major media outlets", "maintains an active digital presence", "Awards and recognition" headings. Name the outlet and what it reported, or cut.
+- **Destination hygiene:** no bold in running prose except a defined term at first mention; no Markdown (`**`, `###`, `---`, backticks) in Word, email or Jira output; no placeholders left behind (`[Your Name]`, `XX`, `TBD`, "INSERT"); no `utm_source=` or other tracking parameters in any URL; no inline-header lists; no headings in a message under about 150 words. Every citation must resolve to the paper it names and a book citation needs a page. A DOI that opens a different paper is a fabrication.
+- **Change descriptions:** a commit message, Jira comment or edit note says what changed ("Added the 2026 table, removed the duplicate row"). It never assures quality ("improved clarity and flow", "ensured neutrality"), never lists what was "preserved" or "retained", and never stresses that content is "sourced" or "verified".
 
 ### Persuasive authority tropes: remove
 `"The real question is / At its core / What really matters / Fundamentally / The deeper issue"`
@@ -314,10 +380,13 @@ its importance, reflects broader, setting the stage for, key turning point, evol
 
 ## 6. Checklist (run before delivering)
 
-- [ ] One point; the first sentence carries it, with at most one interpretive clause
+- [ ] One point; the first sentence carries it, with at most one interpretive clause, attributed or tied to a figure
 - [ ] Claim first, number behind it; totals and breakdowns after the mechanism
 - [ ] Facts in their neighbours' order, not sorted by topic or importance
-- [ ] Strongest evidence first; other concrete facts kept; only repeats and filler cut
+- [ ] Strongest evidence first; other related facts kept; only repeats, filler and facts unrelated to the core idea cut
+- [ ] One core idea stated in a sentence; each paragraph does one job for it
+- [ ] Every related fact used, including any that cuts against the idea, as the counter-argument
+- [ ] Advice text: addressed to "you", one standout figure, steps in the order the reader acts, specifics from the author's practice (asked for, not invented)
 - [ ] Why it matters said once, tied to a fact; no standalone stakes line
 - [ ] Paragraphs uneven in length; no run of three similar sentences or paragraphs
 - [ ] Colour sparse: plain verbs, one or two vivid words, no unsupported idiom
@@ -344,4 +413,11 @@ its importance, reflects broader, setting the stage for, key turning point, evol
 - [ ] Each tool, dataset or method is introduced with a clause and a reference at first mention; each stated count ("one question") matches the text
 - [ ] Each verb fits its object (a method is applied, a query is run); colons only before a list or quotation, not between two clauses
 - [ ] After a style correction, the whole text was searched for the same pattern and every instance fixed
+- [ ] No `-ing` tail or "creating/driving/contributing" clause that asserts an unmeasured effect; no source's existence offered as proof of importance
+- [ ] No corrective framing ("rather than", "does not establish", "should be treated as"), no availability disclaimer, no speculation filling a gap; any gap is first-person and specific
+- [ ] No announcement of the text, no letter or chatbot boilerplate, no clerk's register
+- [ ] No "associated with" for a relationship that can be stated; no "Despite... faces challenges" formula; no "refers to" lead
+- [ ] No cluster of flagged words (section 4 lists); no dash-negation-triad aphorism; replacements for dashes chosen by sense, not always a period
+- [ ] Destination hygiene: no stray Markdown or bold, no placeholders, no tracking parameters, citations resolve and carry pages
+- [ ] Commit, Jira and edit notes say what changed, with no quality assurance or "preserved" statements
 - [ ] Edit pass done in place (`references/edit_pass.md`)
